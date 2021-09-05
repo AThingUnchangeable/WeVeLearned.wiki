@@ -1,5 +1,5 @@
-# Conditional Stmt (조건문)
-### 조건문 (if)
+# CDMain1
+###  Conditional Stmt조건문 (if)
 if(조건식) : 조건이 참 일 때 실행 될 문장   
 →if문, else (둘 중 하나. 맞냐 아니냐)
 ***
