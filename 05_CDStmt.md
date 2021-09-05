@@ -44,7 +44,8 @@ Solution)
 Solution)
 <pre>
 <code>public class CDMain1 {
-	public static void main(String[] args) {	
+	public static void main(String[] args) {
+	        int age2 = 3;
 		if (age2 > 1 && age2 < 5) {
 			System.out.println("ㅎㅅㅎ");
 		} 
