@@ -1,5 +1,5 @@
 # CDMain1
-###  Conditional Stmt조건문 (if)
+###  _**Conditional Stmt조건문 (if)**_
 if(조건식) : 조건이 참 일 때 실행 될 문장 
 →if문, else (둘 중 하나. 맞냐 아니냐)
 ***
@@ -52,3 +52,62 @@ Solution)
 	}
 }</code>
 </pre>
+***
+### if, else if, else( 여러 조건 중 하나만)
+***
+### Problem2) // 술집에서 입장   
+<pre>
+<code>// 1. 나이가 20살 이상이면 "어서오세요"   
+// 2. 15 <= 나이 < 20 이면 "더 크면 오세요"   
+// 3. 10 <= 나이 < 15 면 "나가"   
+// 4. 나머지는 "귀엽네" </code>
+</pre>  
+
+Solution)
+<pre>
+<code>public class CDMain1 {
+	public static void main(String[] args) {	
+		int height = 120;
+	
+	if (height >= 150) {
+		System.out.println("Welcome");
+	}else if (130 <= height) {
+		System.out.println("welcome Friend");
+	}else if (100 <= height) {
+		System.out.println("welcome Boy");
+	}else {
+		System.out.println("Get out");
+	}
+	}
+}</code>
+</pre>
+***	
+### if, else if (여러개 조건 중 하나만)  <- 4가 들어갈 경우 2의배수, 4의배수도 해당되기 때문에 생길 수 있는 오류에 대응해야함
+***
+### ex)      
+<pre>
+<code>// 1. 5배수 조건 "a 는 5의 배수" 출력   
+// 2. 2배수 조건 "a 는 2의 배수" 출력   
+// 3. 4배수 조건 "a 는 4의 배수" 출력   
+// 나머지는 해당 없음</code>
+</pre>  
+
+Solution)
+<pre>
+<code>public class CDMain1 {
+	public static void main(String[] args) {	
+		int a =4;
+	
+	if (a % 5 == 0) {
+			System.out.println(a + "는 5의 배수");
+		}else if (a % 2 == 0) {
+			System.out.println(a + "는 2의 배수");
+		}else if (a % 4 == 0) {
+			System.out.println(a + "는 4의 배수");
+		}else {
+			System.out.println("해당 없음");
+		}
+	}
+}</code>
+</pre>
+***	
